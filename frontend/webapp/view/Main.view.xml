@@ -15,7 +15,7 @@
 				<Text text="{user>/username}" class="sapUiTinyMarginEnd"/>
 				<Button icon="sap-icon://log" tooltip="{i18n>mainLogout}" press=".onLogout"
 					type="Reject" class="hbLogout"/>			
-	</headerContent>
+			</headerContent>
 		<content>
 		
 			<VBox alignItems="Center" class="sapUiMediumMargin">

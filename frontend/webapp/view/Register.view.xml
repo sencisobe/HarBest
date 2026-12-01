@@ -8,7 +8,7 @@
 			<Input id="password" type="Password" placeholder="{i18n>registerPassword}" liveChange=".onInputChange" />
 			<Input id="confirm" type="Password" placeholder="{i18n>registerConfirm}" liveChange=".onInputChange" />
 			<Button text="{i18n>registerButton}" type="Emphasized" press=".onRegister" />
-			<Link text="{i18n>register2Login}" press=".onGoLogin" />
+			<Link text="{i18n>register2Login}" press=".onGoLogin" class="hbLoginLink" />
 		</VBox>
 	</Page>
 </mvc:View>

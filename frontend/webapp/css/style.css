@@ -68,7 +68,7 @@ html:root {
     --sapProgress_BorderColor: var(--border);
     --sapProgress_Value_Background: var(--green-base);
     --sapProgress_Value_PositiveBackground: var(--positive);
-        --sapProgress_PositiveBackground: var(--progress-track);
+    --sapProgress_PositiveBackground: var(--progress-track);
 
     /* estados (ObjectNumber) */
     --sapPositiveTextColor: var(--positive);
@@ -102,6 +102,11 @@ html:root {
   border-color: var(--negative);
 }
 .hbLogout .sapMBtnIcon { color: var(--negative); }
+
+/*LOGIN */
+
+.hbLoginLink.sapMLnk { color: var(--green-base); }
+.hbLoginLink.sapMLnk:hover { color: var(--green-dark); }
 
 /*MAIN VIEW --------------------------------------*/
 
@@ -156,7 +161,17 @@ html:root {
 .hbWeek { gap: 2.5rem; }
 .hbWeekDay { min-width: 4rem; }
 
+/*generic */
 
+.hbCancelBtn .sapMBtnContent,
+.hbCancelBtn .sapMBtnContent bdi {
+  color: var(--text-muted) !important;
+}
+
+.hbCancelBtn:hover .sapMBtnContent,
+.hbCancelBtn:hover .sapMBtnContent bdi {
+  color: var(--text) !important;
+}
 
 html, body { background: var(--bg); }
 .sapMLnk { text-decoration: underline; }

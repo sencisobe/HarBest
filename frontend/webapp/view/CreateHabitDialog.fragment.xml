@@ -14,7 +14,7 @@
             <Button text="{i18n>createConfirm}" type="Emphasized" press=".onConfirmCreateHabit"/>
         </beginButton>
         <endButton>
-            <Button text="{i18n>commonCancel}" press=".onCancelCreateHabit"/>
+            <Button text="{i18n>commonCancel}" press=".onCancelCreateHabit" class="hbCancelBtn"/>
         </endButton>
     </Dialog>
 </core:FragmentDefinition>
