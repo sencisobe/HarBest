@@ -12,7 +12,7 @@
             <Button text="{i18n>detailWater}" type="Emphasized" press=".onConfirmWaterHabit"/>
         </beginButton>
         <endButton>
-            <Button text="{i18n>commonCancel}" press=".onCancelWaterHabit"/>
+            <Button text="{i18n>commonCancel}" press=".onCancelWaterHabit" class="hbCancelBtn"/>
         </endButton>
     </Dialog>
 </core:FragmentDefinition>

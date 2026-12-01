@@ -84,6 +84,11 @@ html:root {
     --sapFontSemiboldFamily: var(--font);
     --sapFontBoldFamily: var(--font);
     --sapFontHeaderFamily: var(--font);
+    /*Hover*/
+    --sapContent_FocusColor: var(--green-base);
+    --sapField_Hover_BorderColor: var(--green-base);
+    --sapField_Focus_BorderColor: var(--green-base);
+    --sapField_Focus_Background: var(--surface);
 }
 
 /*header*/
@@ -105,8 +110,6 @@ html:root {
 
 /*LOGIN */
 
-.hbLoginLink.sapMLnk { color: var(--green-base); }
-.hbLoginLink.sapMLnk:hover { color: var(--green-dark); }
 
 /*MAIN VIEW --------------------------------------*/
 
@@ -171,6 +174,17 @@ html:root {
 .hbCancelBtn:hover .sapMBtnContent,
 .hbCancelBtn:hover .sapMBtnContent bdi {
   color: var(--text) !important;
+}
+
+.sapMLnk,
+.sapMLnk .sapMLnkText {
+  color: var(--green-base) !important;
+  text-decoration-color: var(--green-base) !important;
+}
+.sapMLnk:hover,
+.sapMLnk:hover .sapMLnkText {
+  color: var(--green-dark) !important;
+  text-decoration-color: var(--green-dark) !important;
 }
 
 html, body { background: var(--bg); }
