@@ -3,9 +3,10 @@
     xmlns="sap.m"
     xmlns:mvc="sap.ui.core.mvc">
     <Page title="{/name}" showNavButton="true" navButtonPress=".onNavBack">
-    <headerContent>
-        <Text text="{user>/username}" class="sapUiTinyMarginEnd"/>
-        <Button icon="sap-icon://log" tooltip="{i18n>mainLogout}" press=".onLogout" />
+   <headerContent>
+        <Text text="{user>/username}" class="hbUser sapUiTinyMarginEnd"/>
+        <Button icon="sap-icon://log" tooltip="{i18n>mainLogout}" press=".onLogout"
+	        type="Reject" class="hbLogout"/>
     </headerContent>
 
     <content>
@@ -17,16 +18,18 @@
             <ProgressIndicator
                 percentValue="{= Math.min(100, ${/minutesDoneToday} / ${/dailyObjectiveTime} * 100)}"
                 displayValue="{/minutesDoneToday} / {/dailyObjectiveTime} {i18n>detailMinutesShort}"
-                state="{= ${/minutesDoneToday} >= ${/dailyObjectiveTime} ? 'Success' : 'Information'}"
+                state="{= ${/minutesDoneToday} >= ${/dailyObjectiveTime} ? 'Success' : 'None'}"
                 showValue="true"
                 width="80%"
-                class="sapUiSmallMarginTop"/>
+                class="hbProgress sapUiSmallMarginTop"/>
 
             <Text text="{= ${/minutesDoneToday} >= ${/dailyObjectiveTime} ? ${i18n>detailObjectiveDone} : ${i18n>detailObjectivePending}}"/>
             <Button text="{i18n>detailWater}" icon="sap-icon://watering-can" type="Emphasized" press=".onOpenWaterDialog" class="sapUiSmallMarginTop"/>
-            <Text text="{i18n>detailLast7Days}" class="sapUiSmallMarginTop sapUiMediumMarginBottom"/>
-            <HBox items="{weekly>/}" wrap="Wrap" justifyContent="SpaceBetween">
-                <VBox alignItems="Center" class="sapUiSmallMarginEnd">
+                
+           <Text text="{i18n>detailLast7Days}" textAlign="Center" width="100%"
+	            class="hbSectionTitle sapUiSmallMarginTop sapUiMediumMarginBottom"/>
+           <HBox items="{weekly>/}" wrap="Wrap" justifyContent="Center" width="100%" class="hbWeek">
+                <VBox alignItems="Center" class="hbWeekDay">
                     <Text text="{weekly>date}"/>
                     <ObjectNumber number="{weekly>duration}" unit="{i18n>detailMinutesShort}"/>
                 </VBox>

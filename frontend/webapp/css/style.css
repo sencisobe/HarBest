@@ -1,0 +1,162 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap");
+
+html:root {
+    /* página */
+    --sapBackgroundColor: var(--bg);
+    --sapShell_Background: var(--bg);
+    --sapGroup_ContentBackground: var(--surface);
+    --sapElement_BorderColor: var(--border);
+
+    /* texto */
+    --sapTextColor: var(--text);
+    --sapGroup_TitleTextColor: var(--text);
+    --sapContent_LabelColor: var(--text-muted);
+    --sapLinkColor: var(--accent);
+    --sapLink_Hover_Color: var(--green-dark);
+
+    /* botones */
+    --sapButton_Emphasized_Background: var(--accent);
+    --sapButton_Emphasized_BorderColor: var(--accent);
+    --sapButton_Emphasized_TextColor: var(--on-accent);
+    --sapButton_Emphasized_Hover_Background: var(--green-dark);
+    --sapButton_Background: var(--surface);
+    --sapButton_BorderColor: var(--accent);
+    --sapButton_TextColor: var(--accent);
+    /* botón normal */
+    --sapButton_Hover_Background: var(--surface-hover);
+    --sapButton_Hover_BorderColor: var(--accent);
+    --sapButton_Hover_TextColor: var(--green-dark);
+    --sapButton_Active_Background: var(--accent);
+    --sapButton_Active_BorderColor: var(--accent);
+    --sapButton_Active_TextColor: var(--on-accent);
+
+    /* botón enfatizado */
+    --sapButton_Emphasized_Hover_BorderColor: var(--green-dark);
+    --sapButton_Emphasized_Active_Background: var(--green-dark);
+    --sapButton_Emphasized_Active_BorderColor: var(--green-dark);
+    
+    /*header */
+    --sapPageHeader_Background: var(--surface);
+    --sapPageHeader_BorderColor: var(--border);
+    --sapPageHeader_TextColor: var(--text);
+
+     /* botón Reject (borrar) */
+    --sapButton_Reject_Background: var(--negative-soft);
+    --sapButton_Reject_BorderColor: #D49A92;
+    --sapButton_Reject_TextColor: var(--negative);
+    --sapButton_Reject_Hover_Background: var(--negative-soft-hover);
+    --sapButton_Reject_Hover_BorderColor: var(--negative);
+    --sapButton_Reject_Hover_TextColor: var(--negative);
+    --sapButton_Reject_Active_Background: var(--negative);
+    --sapButton_Reject_Active_BorderColor: var(--negative);
+    --sapButton_Reject_Active_TextColor: var(--on-accent);
+
+  /* inputs */
+    --sapField_BorderColor: var(--field-border);
+    --sapProgress_Background: var(--progress-track);
+    --sapProgress_Value_Background: var(--progress-fill);
+    --sapProgress_BorderColor: var(--field-border);
+
+  /* listas */
+    --sapList_Background: var(--surface);
+    --sapList_BorderColor: var(--border);
+    --sapList_Hover_Background: var(--surface-hover);
+    --sapList_SelectionBackgroundColor: var(--surface-hover);
+
+    /* progreso */
+    --sapProgress_Background: var(--surface-hover);
+    --sapProgress_BorderColor: var(--border);
+    --sapProgress_Value_Background: var(--green-base);
+    --sapProgress_Value_PositiveBackground: var(--positive);
+        --sapProgress_PositiveBackground: var(--progress-track);
+
+    /* estados (ObjectNumber) */
+    --sapPositiveTextColor: var(--positive);
+    --sapNegativeTextColor: var(--negative);
+    --sapCriticalTextColor: var(--critical);
+
+    /* foco y selección */
+    --sapContent_FocusColor: var(--accent);
+    --sapHighlightColor: var(--accent);
+
+    /* fuente */
+    --sapFontFamily: var(--font);
+    --sapFontSemiboldFamily: var(--font);
+    --sapFontBoldFamily: var(--font);
+    --sapFontHeaderFamily: var(--font);
+}
+
+/*header*/
+
+.hbUser.sapMText { font-weight: 600; color: var(--text); }
+
+.sapMPageHeader .sapMTitle { font-weight: 500; }
+
+.hbLogout.sapMBtn .sapMBtnInner {
+  background: var(--negative-soft);
+  border-color: #D49A92;
+  color: var(--negative);
+}
+.hbLogout.sapMBtn:hover .sapMBtnInner {
+  background: var(--negative-soft-hover);
+  border-color: var(--negative);
+}
+.hbLogout .sapMBtnIcon { color: var(--negative); }
+
+/*MAIN VIEW --------------------------------------*/
+
+.hbList { background: transparent; padding: 0 1rem; }
+
+.hbHabit.sapMLIB {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  margin-bottom: 0.75rem;
+  box-shadow: 0 1px 3px rgba(58, 58, 30, 0.12);
+}
+
+.hbHabit.sapMLIB:hover { background: var(--surface-hover); }
+
+.hbHabitContent { padding: 0.75rem 1rem; }
+.hbHabitName { font-weight: 700; }
+
+.hbCreateBtn.sapMBtn { min-width: 14rem; }
+
+.hbCreateBtn .sapMBtnInner {
+  height: 3rem;
+  font-size: 1.125rem;
+  border-radius: 1.5rem;
+}
+
+.hbCreateBtn .sapMBtnIcon { font-size: 1.25rem; }
+
+.hbAppTitle.sapMTitle {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+/*HABIT DETAIL --------------------------------------*/
+/* barra: en curso (Information) */
+.sapMPI.hbProgress .sapMPIBar {
+  background: var(--progress-fill);
+}
+
+/* barra: objetivo cumplido (Success) */
+.sapMPI.hbProgress .sapMPIBarPositive {
+  background: var(--positive);
+}
+
+/*texto*/
+.hbSectionTitle.sapMText {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.hbWeek { gap: 2.5rem; }
+.hbWeekDay { min-width: 4rem; }
+
+
+
+html, body { background: var(--bg); }
+.sapMLnk { text-decoration: underline; }

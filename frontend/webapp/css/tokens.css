@@ -1,0 +1,38 @@
+:root {
+    /* base */
+    --bg: #F0DED1;
+    --surface: #FAF4EE;
+    --surface-hover: #E8D3C4;
+    --border: #C4AAA0;          /* solo decorativo */
+    --field-border: #5C6142;
+
+    /* texto */
+    --text: #3A3A1E;
+    --text-muted: #5C6142;
+
+    /* plantas */
+    --green-base: #4E6B26;
+    --green-light: #84905F;     /* solo decorativo */
+    --green-thirsty: #9A6A2A;
+    --brown: #7A5638;
+
+    /* progreso */
+    --progress-track: #B8D38B;
+    --progress-fill: #4E6B26;
+
+    /* acción */
+    --accent: #3F5A24;
+    --green-dark: #2B3F19;      /* hover */
+    --on-accent: #FFFFFF;
+
+
+    /* estados */
+    --positive: #2A6B32;
+    --negative: #A52F24;
+        --negative-soft: #F6DAD5;
+        --negative-soft-hover: #EFC4BD;
+    --critical: #7A5200;
+
+    /* tipografía */
+    --font: "Nunito", sans-serif;
+}

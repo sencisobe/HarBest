@@ -13,23 +13,26 @@
 		id="page">
 			<headerContent>
 				<Text text="{user>/username}" class="sapUiTinyMarginEnd"/>
-				<Button icon="sap-icon://log" tooltip="Log out" press=".onLogout" />
-			</headerContent>
+				<Button icon="sap-icon://log" tooltip="{i18n>mainLogout}" press=".onLogout"
+					type="Reject" class="hbLogout"/>			
+	</headerContent>
 		<content>
 		
 			<VBox alignItems="Center" class="sapUiMediumMargin">
 				<Image src="images/cartoon-illustration-of-a-tree-with-green-leaves-free-png.webp" width="150px" class="sapUiSmallMarginBottom"/>
-				<Title text="{i18n>appTitle}" level="H1"/>
-				<Text text="{i18n>appDescription}" class="sapUiTinyMarginTop"/>
+				<Title text="{i18n>appTitle}" level="H1" titleStyle="H1" class="hbAppTitle"/>
 			</VBox>
 			
-			<Button text="{i18n>mainCreateHabit}" press=".onOpenCreateDialog" icon="sap-icon://add" class="sapUiSmallMarginBottom"/>
+			<HBox justifyContent="Center" width="100%">
+				<Button text="{i18n>mainCreateHabit}" press=".onOpenCreateDialog" 
+					class="hbCreateBtn sapUiSmallMarginBottom"/>
+			</HBox>
 
-			<List items="{/}">
-				<CustomListItem type="Navigation" press=".onHabitPress">
-					<HBox justifyContent="SpaceBetween" alignItems="Center" width="100%">
+			<List items="{/}" class="hbList" showSeparators="None">
+				<CustomListItem type="Navigation" press=".onHabitPress" class="hbHabit">
+					<HBox justifyContent="SpaceBetween" alignItems="Center" width="100%" class="hbHabitContent">
 						<VBox>
-							<Text text="{name}"/>
+							<Text text="{name}" class="hbHabitName"/>
 							<Text text="{growthStage} - {= Math.round(${totalExperience})} XP"/>
 						</VBox>
 						<Button icon="sap-icon://delete" press="onDeleteHabit" type="Reject"/>

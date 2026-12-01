@@ -32,7 +32,12 @@
 			"type": "XML",
 			"id": "app"
 		},
-
+		"resources": {
+		"css": [
+			{ "uri": "css/tokens.css" },
+			{ "uri": "css/style.css" }
+		]
+		},
 		"dependencies": {
 			"minUI5Version": "1.152.0",
 			"libs": {
